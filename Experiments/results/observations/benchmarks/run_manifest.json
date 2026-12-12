@@ -1,0 +1,120 @@
+{
+  "config": {
+    "protocol_id": "publication_20261130_v1",
+    "seed": 301120261,
+    "data": {
+      "sizes": [
+        8,
+        12,
+        24,
+        50,
+        100
+      ],
+      "additional_edge_probabilities": [
+        "0.15",
+        "0.5"
+      ],
+      "independent_graphs_per_cell": 10,
+      "profiles": [
+        "uniform",
+        "rank_10",
+        "rank_10000",
+        "dominance_1/4",
+        "dominance_1/2",
+        "dominance_9/10",
+        "lognormal",
+        "pareto"
+      ],
+      "assignments": [
+        "random",
+        "positive",
+        "negative"
+      ],
+      "parent_families": [
+        "Amaral",
+        "Anjos",
+        "Sko"
+      ],
+      "derived_sizes": [
+        12,
+        24
+      ],
+      "derived_profiles": [
+        "uniform",
+        "rank_10000",
+        "dominance_1/2"
+      ]
+    },
+    "recursive": {
+      "exact_max_n": 12,
+      "diagnostic_max_n": 12,
+      "separator_restarts": 8
+    },
+    "search": {
+      "seeds": [
+        301120261,
+        301120262,
+        301120263
+      ],
+      "restarts": 20,
+      "max_evaluations": 200000,
+      "budgets": [
+        {
+          "max_n": 24,
+          "seconds": "0.25"
+        },
+        {
+          "max_n": 100,
+          "seconds": "1"
+        },
+        {
+          "max_n": 2000,
+          "seconds": "3"
+        }
+      ]
+    },
+    "exact": {
+      "backend": "cpp",
+      "max_n": 24,
+      "memory_mb": 1024,
+      "time_limit": 120
+    },
+    "budgets": {
+      "fractions": [
+        "0",
+        "0.01",
+        "0.02",
+        "0.05",
+        "0.10"
+      ],
+      "max_n": 12,
+      "max_labels": 500000,
+      "time_limit": 60
+    },
+    "analysis": {
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 301120261
+    },
+    "objectives": [
+      "quadratic"
+    ]
+  },
+  "environment": {
+    "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13950HX",
+    "execution": "serial; exact DP is single-threaded",
+    "logical_cpus": 32,
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "thread_environment": {
+      "MKL_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    }
+  },
+  "started_utc": "2026-11-30T15:38:18.434056+00:00",
+  "timing_note": "Search budget charges construction plus C++ search; diagnostics and common anchor preparation are separate. Python/process verification overhead is reported separately.",
+  "stopping_note": "Wall time, evaluated-neighbor count, and restart caps all apply; wall-clock stopping can change exact trajectories across executions.",
+  "source_manifest_sha256": "cd6cdd11c194219402882908e7fa1f03e8836fb2140e8e2825fff012dbdd59b5"
+}

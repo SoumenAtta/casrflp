@@ -1,0 +1,13 @@
+{
+  "source_page": "https://grafo.etsii.urjc.es/optsicom/srflp",
+  "retrieved_utc": "2026-11-30T01:51:15.298011+00:00",
+  "downloads": [
+    {
+      "url": "https://grafo.etsii.urjc.es/optsicom/srflp/srflp_instances.zip",
+      "file": "data/raw/optsicom/srflp_instances.zip",
+      "sha256": "0d9d7a9e9ecb59a3c86602cba221afbfb6a30ab0aafb6e1389d29719c282bfe2",
+      "bytes": 4362065
+    }
+  ],
+  "license_note": "No explicit dataset license found on the source page; retain attribution and verify redistribution terms before public release."
+}

@@ -1,0 +1,399 @@
+{
+  "table_1_joint": [
+    {
+      "set": "Generated",
+      "cases": 1320,
+      "construction": "CBRA",
+      "mean": 2.532,
+      "median": 1.863,
+      "p95": 6.166,
+      "maximum": 25.089,
+      "lower_ratio": 611
+    },
+    {
+      "set": "Generated",
+      "cases": 1320,
+      "construction": "LBRA",
+      "mean": 1.983,
+      "median": 1.793,
+      "p95": 3.373,
+      "maximum": 6.721,
+      "lower_ratio": 706
+    },
+    {
+      "set": "Derived",
+      "cases": 602,
+      "construction": "CBRA",
+      "mean": 1.731,
+      "median": 1.581,
+      "p95": 2.846,
+      "maximum": 3.808,
+      "lower_ratio": 163
+    },
+    {
+      "set": "Derived",
+      "cases": 602,
+      "construction": "LBRA",
+      "mean": 1.385,
+      "median": 1.345,
+      "p95": 1.814,
+      "maximum": 2.286,
+      "lower_ratio": 439
+    }
+  ],
+  "generated_joint_by_length_profile": [
+    {
+      "set": "One facility occupies 90% of the row",
+      "cases": 180,
+      "construction": "CBRA",
+      "mean": 5.451
+    },
+    {
+      "set": "One facility occupies 90% of the row",
+      "cases": 180,
+      "construction": "LBRA",
+      "mean": 1.451
+    },
+    {
+      "set": "Other length profiles",
+      "cases": 1140,
+      "construction": "CBRA",
+      "mean": 2.072
+    },
+    {
+      "set": "Other length profiles",
+      "cases": 1140,
+      "construction": "LBRA",
+      "mean": 2.067
+    }
+  ],
+  "table_2_panel_A": [
+    {
+      "set": "Generated",
+      "cases": 2200,
+      "before_search": 6.539,
+      "CBRA_LS": {
+        "gain": -0.017,
+        "interval": [
+          -0.048,
+          0.014
+        ]
+      },
+      "multistart": {
+        "gain": 0.036,
+        "interval": [
+          -0.001,
+          0.074
+        ]
+      }
+    },
+    {
+      "set": "Derived",
+      "cases": 602,
+      "before_search": 13.711,
+      "CBRA_LS": {
+        "gain": 0.005,
+        "interval": [
+          -0.001,
+          0.012
+        ]
+      },
+      "multistart": {
+        "gain": 0.004,
+        "interval": [
+          -0.005,
+          0.014
+        ]
+      }
+    },
+    {
+      "set": "Original",
+      "cases": 123,
+      "before_search": -6.435,
+      "CBRA_LS": {
+        "gain": -3.179,
+        "interval": [
+          -4.613,
+          -1.887
+        ]
+      },
+      "multistart": {
+        "gain": -4.157,
+        "interval": [
+          -6.004,
+          -2.475
+        ]
+      }
+    }
+  ],
+  "table_2_panel_B": [
+    {
+      "set": "All selected",
+      "cases": 15,
+      "original_time_limit": -3.211,
+      "equal_evaluations": 0.031
+    },
+    {
+      "set": "Fewer than 500 facilities",
+      "cases": 13,
+      "original_time_limit": 0.007,
+      "equal_evaluations": 0.024
+    },
+    {
+      "set": "Anjos-large",
+      "cases": 1,
+      "original_time_limit": -24.102,
+      "equal_evaluations": -0.033
+    },
+    {
+      "set": "Sko-large",
+      "cases": 1,
+      "original_time_limit": -24.148,
+      "equal_evaluations": 0.187
+    }
+  ],
+  "table_2_panel_C": [
+    {
+      "set": "All original benchmarks",
+      "cases": 123,
+      "CBRA_LS": {
+        "construction_seconds": 0.48,
+        "charged_total_seconds": 1.45
+      },
+      "LBRA_LS": {
+        "construction_seconds": 0.79,
+        "charged_total_seconds": 1.54
+      },
+      "multistart": {
+        "construction_seconds": 0.0,
+        "charged_total_seconds": 1.32
+      }
+    },
+    {
+      "set": "All with 500 facilities",
+      "cases": 10,
+      "CBRA_LS": {
+        "construction_seconds": 1.42,
+        "charged_total_seconds": 3.0
+      },
+      "LBRA_LS": {
+        "construction_seconds": 2.39,
+        "charged_total_seconds": 3.0
+      },
+      "multistart": {
+        "construction_seconds": 0.0,
+        "charged_total_seconds": 3.0
+      }
+    },
+    {
+      "set": "Anjos-large, matched",
+      "cases": 1,
+      "CBRA_LS": {
+        "construction_seconds": 1.43,
+        "charged_total_seconds": 3.0
+      },
+      "LBRA_LS": {
+        "construction_seconds": 2.47,
+        "charged_total_seconds": 3.0
+      },
+      "multistart": {
+        "construction_seconds": 0.0,
+        "charged_total_seconds": 3.0
+      }
+    },
+    {
+      "set": "Sko-large, matched",
+      "cases": 1,
+      "CBRA_LS": {
+        "construction_seconds": 1.43,
+        "charged_total_seconds": 3.0
+      },
+      "LBRA_LS": {
+        "construction_seconds": 2.46,
+        "charged_total_seconds": 3.0
+      },
+      "multistart": {
+        "construction_seconds": 0.0,
+        "charged_total_seconds": 3.0
+      }
+    }
+  ],
+  "table_2_panel_D": [
+    {
+      "set": "Generated",
+      "cases": 1320,
+      "CBRA_LS": 1.0012,
+      "LBRA_LS": 1.0014,
+      "multistart": 1.0013
+    },
+    {
+      "set": "Derived",
+      "cases": 602,
+      "CBRA_LS": 1.0002,
+      "LBRA_LS": 1.0002,
+      "multistart": 1.0002
+    }
+  ],
+  "table_3_panel_A": [
+    {
+      "set": "Generated",
+      "allowance_pct": 10.0,
+      "cases": 880,
+      "mean_C1_increase_pct": 0.623,
+      "mean_C2_reduction_pct": 1.217,
+      "median_C2_reduction_pct": 0.0,
+      "largest_C2_reduction_pct": 40.627,
+      "improved": 277
+    },
+    {
+      "set": "Derived",
+      "allowance_pct": 10.0,
+      "cases": 301,
+      "mean_C1_increase_pct": 0.22,
+      "mean_C2_reduction_pct": 0.357,
+      "median_C2_reduction_pct": 0.0,
+      "largest_C2_reduction_pct": 6.392,
+      "improved": 82
+    }
+  ],
+  "table_3_panel_B": [
+    {
+      "set": "Generated",
+      "cases": 19,
+      "uncapped_mean_reduction_pct": 4.031,
+      "capped_mean_reduction_pct": 1.334,
+      "improved_with_cap": 6,
+      "cases_with_varying_baseline_peaks": 0,
+      "higher_peak_required": 19
+    },
+    {
+      "set": "Derived",
+      "cases": 10,
+      "uncapped_mean_reduction_pct": 0.961,
+      "capped_mean_reduction_pct": 0.315,
+      "improved_with_cap": 3,
+      "cases_with_varying_baseline_peaks": 0,
+      "higher_peak_required": 10
+    }
+  ],
+  "budget_example": {
+    "profile_cases": 120,
+    "profile_zero_reduction": 102,
+    "instance": "ejor_random_n8_d0p15_s9238688549504456002__dominance_9of10__positive",
+    "C1_increase_pct": 5.802,
+    "C2_reduction_pct": 40.627,
+    "long_facility_half_loads_baseline": [
+      "66",
+      "0"
+    ],
+    "long_facility_half_loads_budget": [
+      "39",
+      "33"
+    ]
+  },
+  "matched_search_details": {
+    "searches": 180,
+    "matched_balance_before_search": -1.03,
+    "matched_balance_after_search": -0.062,
+    "saved_evaluation_ranges_at_500": {
+      "CBRA": [
+        2213,
+        2509
+      ],
+      "LBRA": [
+        414,
+        474
+      ]
+    }
+  },
+  "sampled_separator_bounds": {
+    "benchmark": {
+      "cases": 6,
+      "max_upper_bound": 1.259
+    },
+    "benchmark_adapted": {
+      "cases": 6,
+      "max_upper_bound": 1.588
+    },
+    "generated_benchmark_derived": {
+      "cases": 6,
+      "max_upper_bound": 1.203
+    },
+    "generated_synthetic": {
+      "cases": 6,
+      "max_upper_bound": 1.403
+    }
+  },
+  "table_D5_panel_A": [
+    {
+      "case": "Anjos-large",
+      "construction": "CBRA",
+      "larger_root_child": 333,
+      "total_seconds": 1.919,
+      "root_seconds": 0.742,
+      "below_root_seconds": 1.049,
+      "components_and_singletons_seconds": 0.0,
+      "heuristic_size_squares": 551357,
+      "largest_singleton_split": 0
+    },
+    {
+      "case": "Anjos-large",
+      "construction": "LBRA",
+      "larger_root_child": 431,
+      "total_seconds": 3.35,
+      "root_seconds": 0.758,
+      "below_root_seconds": 2.444,
+      "components_and_singletons_seconds": 0.01,
+      "heuristic_size_squares": 993058,
+      "largest_singleton_split": 10
+    },
+    {
+      "case": "Sko-large",
+      "construction": "CBRA",
+      "larger_root_child": 333,
+      "total_seconds": 1.9,
+      "root_seconds": 0.733,
+      "below_root_seconds": 1.042,
+      "components_and_singletons_seconds": 0.0,
+      "heuristic_size_squares": 551357,
+      "largest_singleton_split": 0
+    },
+    {
+      "case": "Sko-large",
+      "construction": "LBRA",
+      "larger_root_child": 430,
+      "total_seconds": 3.335,
+      "root_seconds": 0.754,
+      "below_root_seconds": 2.401,
+      "components_and_singletons_seconds": 0.01,
+      "heuristic_size_squares": 987266,
+      "largest_singleton_split": 5
+    }
+  ],
+  "table_D5_panel_B": {
+    "cases": 15,
+    "before_search_gain": -1.03,
+    "equal_evaluations_gain": -0.062,
+    "runs_at_evaluation_limit": 180
+  },
+  "table_D5_panel_C": [
+    {
+      "case": "Anjos-large",
+      "larger_root_child_count": 375,
+      "larger_root_child_length": 431,
+      "original_gap_seconds": 1.48,
+      "matched_gap_seconds": 1.24
+    },
+    {
+      "case": "Sko-large",
+      "larger_root_child_count": 375,
+      "larger_root_child_length": 430,
+      "original_gap_seconds": 1.49,
+      "matched_gap_seconds": 1.04
+    }
+  ],
+  "construction_profiling_difference_seconds": [
+    0.47,
+    0.88
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "protocol_id": "publication_20261130_v1",
+  "seed": 301120261,
+  "description": "Computational assessment of transportation cost and quadratic corridor congestion.",
+  "output": "results/recomputed",
+  "data": {
+    "sizes": [
+      8,
+      12,
+      24,
+      50,
+      100
+    ],
+    "additional_edge_probabilities": [
+      "0.15",
+      "0.5"
+    ],
+    "independent_graphs_per_cell": 10,
+    "profiles": [
+      "uniform",
+      "rank_10",
+      "rank_10000",
+      "dominance_1/4",
+      "dominance_1/2",
+      "dominance_9/10",
+      "lognormal",
+      "pareto"
+    ],
+    "assignments": [
+      "random",
+      "positive",
+      "negative"
+    ],
+    "parent_families": [
+      "Amaral",
+      "Anjos",
+      "Sko"
+    ],
+    "derived_sizes": [
+      12,
+      24
+    ],
+    "derived_profiles": [
+      "uniform",
+      "rank_10000",
+      "dominance_1/2"
+    ]
+  },
+  "recursive": {
+    "exact_max_n": 12,
+    "diagnostic_max_n": 12,
+    "separator_restarts": 8
+  },
+  "search": {
+    "seeds": [
+      301120261,
+      301120262,
+      301120263
+    ],
+    "restarts": 20,
+    "max_evaluations": 200000,
+    "budgets": [
+      {
+        "max_n": 24,
+        "seconds": "0.25"
+      },
+      {
+        "max_n": 100,
+        "seconds": "1"
+      },
+      {
+        "max_n": 2000,
+        "seconds": "3"
+      }
+    ]
+  },
+  "objectives": [
+    "quadratic"
+  ],
+  "exact": {
+    "backend": "cpp",
+    "max_n": 24,
+    "memory_mb": 1024,
+    "time_limit": 120
+  },
+  "budgets": {
+    "fractions": [
+      "0",
+      "0.01",
+      "0.02",
+      "0.05",
+      "0.10"
+    ],
+    "max_n": 12,
+    "max_labels": 500000,
+    "time_limit": 60
+  },
+  "analysis": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 301120261
+  }
+}
